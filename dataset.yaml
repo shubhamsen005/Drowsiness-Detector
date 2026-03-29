@@ -1,0 +1,9 @@
+path: ./data  # root dataset directory
+train: images/train
+val: images/val
+test: images/test  # optional
+
+nc: 2  # number of classes
+names:
+  0: open  # awake / eyes open
+  1: closed # drowsy / eyes closed 
